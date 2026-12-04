@@ -38,7 +38,6 @@ public sealed class SteamGridBoxMod : MelonMod
         Instance = this;
         config = ModConfig.Load();
         RegisterSettings();
-        LoggerInstance.Msg($"Config: {ModConfig.FilePath}");
     }
 
     private void RegisterSettings()
